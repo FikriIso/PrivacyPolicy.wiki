@@ -6,7 +6,7 @@ Last modified: 21-05-2023
 Our users are very important to us. 
 We therefore inform you about what information we collect, why we need it, and what we do with it.
 
-QuranApp does **NOT**:
+**This app does NOT:**
 * Store any personal or sensitive information
 * Share any personal or sensitive information with anyone or any company
 * Track you
@@ -16,7 +16,7 @@ QuranApp does **NOT**:
 * Sell or buy anything remotely related to an advert
 
 
-This app does: 
+**This app does:**
 * Require location information in order to provide our users accurate Prayer times. 
   This location information can be turned off on the settings page and users can choose to select the country and city manually.
 * Require notification permissions in order to send notifications about prayer times. Notifications can be turned off on the settings page.
